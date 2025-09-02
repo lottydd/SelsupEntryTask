@@ -1,0 +1,4 @@
+crptapi:
+  base-url: https://ismp.crpt.ru/api/v3/lk/documents/create
+  request-limit: 10
+  request-unit: SECONDS
